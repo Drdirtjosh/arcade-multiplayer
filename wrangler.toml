@@ -1,0 +1,12 @@
+name = "arcade-multiplayer"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[durable_objects]
+bindings = [
+  { name = "ARCADE_ROOM", class_name = "ArcadeRoom" }
+]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ArcadeRoom"]
